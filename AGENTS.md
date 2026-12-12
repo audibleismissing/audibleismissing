@@ -98,8 +98,8 @@ Each integration under `app/app_helpers/` follows: `*_api.py` (HTTP client) →
   individually — a new router module with its own getter must be added there.
 - The repo was transferred from `tupcakes/audibleismissing`; use
   `audibleismissing/audibleismissing` in links.
-- `.github/copilot-instructions.md` holds similar guidance for GitHub Copilot;
-  keep it in sync if you change architecture facts here.
+- This file replaces the former `.github/copilot-instructions.md`; update it
+  here when architecture facts change.
 
 ## Key files
 
