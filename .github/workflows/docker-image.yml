@@ -29,6 +29,7 @@ jobs:
           fi
 
           gh release create "$RELEASE_TAG" \
+            --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" \
             --generate-notes \
             --title "$RELEASE_TAG"
